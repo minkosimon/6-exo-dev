@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: GPL-2.0
+#
+# Hello World driver configuration
+#
+
+menuconfig HELLO_WORLD
+	tristate "Hello World example driver"
+	help
+	  This is a simple Hello World kernel module for learning purposes.
+	  It demonstrates the basic structure of a Linux kernel module.
+
+	  To compile this driver as a module, choose M here: the module
+	  will be called hello-world.
+
+	  If unsure, say N.
